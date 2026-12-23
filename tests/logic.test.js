@@ -62,6 +62,13 @@ test('anything with honey is off limits for babies', () => {
   }
 });
 
+test('dinners marked for ages 2 to 6 really suit a two-year-old', () => {
+  const little = RECIPES.filter((r) => L.hasTag(r, 'little'));
+  for (const r of little) assert.equal(L.reasonHidden(r, family({ members: people(18, 2) })), null, r.id);
+  // Round, firm foods must come with cutting advice.
+  for (const r of RECIPES) for (const [, , name, , note = ''] of r.ing) if (/grapes|cherry tomatoes|hot dogs/.test(name)) assert.match(`${note} ${r.kids.toddler}`, /quarter|halve|chop/i, `${r.id}: ${name}`);
+});
+
 test('ingredient allergen words are recognised without false alarms', () => {
   assert.deepEqual(L.findAllergens(['coconut milk', 'butternut squash', 'corn tortillas', 'eggplant']), []);
   assert.deepEqual(L.findAllergens(['peanut butter']), ['peanut']);
@@ -69,6 +76,8 @@ test('ingredient allergen words are recognised without false alarms', () => {
   assert.deepEqual(L.findAllergens(['Soy Sauce']), ['wheat', 'soy']);
   assert.deepEqual(L.findAllergens(['King Prawns', 'Tahini']), ['shellfish', 'sesame']);
   assert.deepEqual(L.findAllergens(['Rice Vermicelli', 'coconut cream']), []);
+  assert.deepEqual(L.findAllergens(['mini bagels']), ['wheat']);
+  assert.deepEqual(L.findAllergens(['frozen fish sticks']), ['wheat', 'fish']);
 });
 
 test('portions follow age', () => {

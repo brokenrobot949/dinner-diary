@@ -19,7 +19,7 @@ export const allergenLabel = (id) => ALLERGENS.find((a) => a.id === id)?.label ?
 const ALLERGEN_WORDS = {
   dairy: /\b(milk|butter|buttermilk|cheese|cheddar|mozzarella|parmesan|parmigiano|ricotta|feta|gruy[eè]re|mascarpone|paneer|halloumi|cream|cr[eè]me|yogh?urt|ghee|custard|condensed milk|curds?|tortellini|ravioli)\b/i,
   egg: /\b(eggs?|egg yolks?|mayonnaise|mayo|meringue|egg noodles|tortellini|ravioli|gnocchi|wonton wrappers?|hawaiian rolls?)\b/i,
-  wheat: /\b(flour|wheat|bread|breadcrumbs?|panko|pasta|spaghetti|macaroni|noodles?|lasagne?|fettuccine|linguine|penne|farfalle|rigatoni|vermicelli|couscous|bulgur|semolina|barley|rye|buns?|rolls?|baguettes?|pitt?a|naan|filo|phyllo|pastry|crackers?|biscuits?|soy sauce|seitan|tortellini|ravioli|gnocchi|wonton wrappers?|cornflakes|pizza dough|dough|orzo|udon|ramen|cream of (mushroom|chicken))\b/i,
+  wheat: /\b(flour|wheat|bread|breadcrumbs?|panko|pasta|spaghetti|macaroni|noodles?|lasagne?|fettuccine|linguine|penne|farfalle|rigatoni|vermicelli|couscous|bulgur|semolina|barley|rye|buns?|rolls?|baguettes?|pitt?a|naan|filo|phyllo|pastry|crackers?|biscuits?|soy sauce|seitan|tortellini|ravioli|gnocchi|wonton wrappers?|cornflakes|bagels?|fish (sticks|fingers)|pizza dough|dough|orzo|udon|ramen|cream of (mushroom|chicken))\b/i,
   soy: /\b(soy|soya|tofu|edamame|miso|tempeh|teriyaki|hoisin|hawaiian rolls?|cream of (mushroom|chicken)|refrigerated biscuits)\b/i,
   peanut: /\b(peanuts?|groundnuts?|satay)\b/i,
   nuts: /\b(almonds?|cashews?|walnuts?|pecans?|pistachios?|hazelnuts?|macadamias?|brazil nuts?|pine nuts?|chestnuts?|praline|marzipan|mixed nuts|nuts)\b/i,
@@ -164,6 +164,7 @@ export function mentions(texts, avoided) {
 }
 
 export const FILTERS = [
+  { id: 'little', label: 'Best for ages 2 to 6' },
   { id: 'quick', label: '30 minutes or less' },
   { id: 'onepan', label: 'One pan' },
   { id: 'slow', label: 'Slow cooker' },

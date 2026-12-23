@@ -6,7 +6,7 @@ Simple, kid-friendly dinner ideas, sized for your family. It runs in a phone or 
 
 ## What it does
 
-- **Dinners:** 40 easy recipes with short directions, notes by age, and a link to where each idea came from.
+- **Dinners:** 70 easy recipes with short directions, notes by age, a filter for ages 2 to 6, and a link to where each idea came from.
 - **Family filter:** ages set the amounts, and allergies or skipped foods hide recipes.
 - **Discover more:** extra ideas from [TheMealDB](https://www.themealdb.com), a free recipe database.
 - **Cooking mode:** one big step at a time, with timers and a screen that stays on where the browser allows it.
