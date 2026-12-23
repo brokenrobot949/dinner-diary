@@ -18,7 +18,7 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; } /* The tablecloth is as wide as the window, scrollbar included. */
 body { margin: 0; background: var(--enamel); color: var(--ink); font: 400 1.0625rem/1.5 var(--body); padding-bottom: var(--tabs); }
 main { max-width: 1080px; margin: 0 auto; padding: 0 var(--gap) 32px; outline: none; }
 h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.15; margin: 0; text-wrap: balance; }
