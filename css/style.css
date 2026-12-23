@@ -222,6 +222,7 @@ legend { font-weight: 700; padding: 0; margin-bottom: 6px; }
   .count { position: static; }
   .cards { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
   .finder { top: 62px; }
+  .chips { flex-wrap: wrap; }
   .surprise { max-width: 360px; }
   dialog { margin: auto; border-radius: 28px; }
 }
